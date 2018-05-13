@@ -27,7 +27,7 @@ To remove a file from the network:
 
 To share a file with another user:
 
-`POST file/<fileId>/share?userAddress=<userAddress>&accessLevel=<accessLevel>`
+`POST file/<fileId>/share?userAddress=<userAddress>&userKey=<userKey>&accessLevel=<accessLevel>`
 
 To revoke a user's share:
 
