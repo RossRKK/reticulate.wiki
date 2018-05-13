@@ -1,9 +1,5 @@
 # Reticulate Web API
-In order to facilitate easier development of Reticulate based applications, a web server is included as part of the reticulate peer. Currently, this is very simple and only supports the fetch operation, however, in the future, it is planned to contain API endpoints for all of the major network functions.
-
-This is intended to allow the development of an App Store system that runs on the reticulate network.
-
-The planned API is detailed below:
+In order to facilitate easier development of Reticulate based applications, a web server is included as part of the reticulate peer. This is intended to allow the development of an App Store system that runs on the reticulate network.
 
 ## API
 
