@@ -1,4 +1,4 @@
-First you will need an Ethereum wallet file (https://github.com/ethereum/wiki/wiki/Web3-Secret-Storage-Definition) these can be generated using many Ethereum clients such as eth and geth. Alternatively, use the wallet.json file in the repo (its password is "password"). Reticulate currently runs on the Rinkeby network.
+First you will need an Ethereum wallet file (https://github.com/ethereum/wiki/wiki/Web3-Secret-Storage-Definition) these can be generated using many Ethereum clients such as eth and geth. Alternatively, use the wallet.json file in the repo (its password is "password"). Reticulate currently runs on the **Rinkeby** network.
 
 To setup a Reticulate node:
 1. Download and extract the .zip for the latest release.
